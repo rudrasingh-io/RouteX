@@ -2,7 +2,7 @@
 
 **Deterministic multi-stage logistics optimization engine combining 0/1 Knapsack Dynamic Programming, Dijkstra's Shortest Path, and Deadline-Aware Greedy Routing.**
 
-[Architecture](#2-multi-stage-algorithmic-architecture) · [Complexity & Trade-offs](#3-algorithmic-formulations--complexity) · [Quick Start](#5-quick-start) · [Tests](#7-automated-testing) · MIT License
+[**Live Demo**](https://routex-liart.vercel.app) · [Architecture](#2-multi-stage-algorithmic-architecture) · [Complexity & Trade-offs](#3-algorithmic-formulations--complexity) · [Quick Start](#5-quick-start) · [Tests](#7-automated-testing) · MIT License
 
 **Stack:** Python 3.10+ · FastAPI · Pydantic v2 · React 19 · TypeScript · Vite · Tailwind CSS v4 · Leaflet · Recharts · `19` Pytest tests
 
