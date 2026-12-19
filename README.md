@@ -8,6 +8,14 @@
 
 ---
 
+## Application Preview
+
+| Operations Dashboard & Live Route Map | 0/1 Knapsack DP Matrix & Backtracking |
+|---|---|
+| ![RouteX Dashboard](docs/assets/01_dashboard.png) | ![0/1 Knapsack DP Table](docs/assets/02_knapsack_dp_table.png) |
+
+---
+
 ## 1. Overview & Problem Statement
 
 Last-mile delivery accounts for over half of urban logistics operating costs. Dispatchers operating under strict vehicle payload limits ($C$), variable road traffic, and tight delivery windows must solve five coupled problems simultaneously:
