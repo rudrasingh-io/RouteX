@@ -35,14 +35,14 @@ export const Header: React.FC<HeaderProps> = ({
       </div>
 
       <div className="flex items-center gap-2.5">
-        {/* Viva Defense Mode Button */}
+        {/* Algorithm Lab Modal Button */}
         <button
           onClick={onOpenVivaModal}
-          title="Open DAA Viva Defense Dossier, Recurrence Calculator, and Examiner Stress-Tests"
+          title="Open Algorithm Lab, Recurrence Calculator, and Scenario Stress-Tests"
           className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-sky-300 hover:text-white bg-sky-950/40 hover:bg-sky-900/60 border border-sky-600/40 rounded-lg shadow-sm transition-all"
         >
-          <span className="text-sm">🎓</span>
-          <span>Viva Defense Mode</span>
+          <span className="text-sm">⚡</span>
+          <span>Algorithm Lab</span>
         </button>
 
         {/* Dataset Quick Actions */}

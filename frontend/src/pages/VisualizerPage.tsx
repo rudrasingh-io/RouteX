@@ -164,10 +164,10 @@ export const VisualizerPage: React.FC = () => {
         <div>
           <h2 className="text-base font-bold text-white flex items-center gap-2">
             <Activity className="w-4 h-4 text-blue-500" />
-            DAA Algorithm Step-by-Step Visualizer
+            Algorithm Step-by-Step Visualizer
           </h2>
           <p className="text-xs text-slate-400">
-            Interactive examination of recurrence relations, heap relaxations, and heuristic decisions for Viva evaluation
+            Interactive trace of recurrence transitions, Dijkstra heap relaxations, and greedy heuristic scoring
           </p>
         </div>
 

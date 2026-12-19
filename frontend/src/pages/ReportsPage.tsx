@@ -71,7 +71,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ optimization, vehicle 
     return (
       <div className="p-8 text-center text-slate-400 flex flex-col items-center justify-center min-h-[50vh]">
         <div className="w-8 h-8 border-2 border-blue-500 border-t-transparent rounded-full animate-spin mb-3" />
-        <p className="text-sm">Compiling operational report & academic viva dossier...</p>
+        <p className="text-sm">Compiling operational dispatch manifest & complexity audit...</p>
       </div>
     );
   }
@@ -83,7 +83,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ optimization, vehicle 
         <div>
           <h2 className="text-base font-bold text-white flex items-center gap-2">
             <FileText className="w-4 h-4 text-blue-500" />
-            Operational Dispatch Manifest & DAA Academic Dossier
+            Operational Dispatch Manifest & Complexity Audit
           </h2>
           <p className="text-xs text-slate-400">
             Official evaluation record containing multi-stage metrics, validation audits, and asymptotic complexity proofs
@@ -116,7 +116,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ optimization, vehicle 
             <div className="flex items-center gap-2">
               <span className="text-xl font-extrabold text-white">RouteX</span>
               <span className="text-xs px-2 py-0.5 rounded bg-blue-500/20 text-blue-400 font-bold border border-blue-500/30">
-                PBL DAA Edition
+                Optimization Engine
               </span>
             </div>
             <p className="text-xs text-slate-400 mt-0.5">
@@ -195,7 +195,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ optimization, vehicle 
         <div>
           <h3 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3 flex items-center gap-1.5">
             <Sparkles className="w-3.5 h-3.5 text-blue-400" />
-            2. Design & Analysis of Algorithms (DAA) Theoretical Formulation
+            2. Algorithmic Complexity & Theoretical Formulation
           </h3>
 
           <div className="overflow-x-auto border border-slate-800 rounded-lg">
@@ -256,7 +256,7 @@ export const ReportsPage: React.FC<ReportsPageProps> = ({ optimization, vehicle 
               <Sparkles className="w-4 h-4" />
             </span>
             <h3 className="text-sm font-bold text-white">
-              4. DAA Viva Defense Dossier (Key Technical Questions & Model Answers)
+              4. Architecture & Algorithmic Design Decisions
             </h3>
           </div>
 

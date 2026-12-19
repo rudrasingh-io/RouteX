@@ -50,7 +50,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
             <div className="flex items-center gap-1.5">
               <span className="text-xl font-extrabold tracking-tight text-white">RouteX</span>
               <span className="text-[10px] uppercase font-bold tracking-wider px-1.5 py-0.5 rounded bg-blue-500/20 text-blue-400 border border-blue-500/30">
-                PBL
+                v1.0
               </span>
             </div>
             <p className="text-xs text-slate-400 font-medium">Last-Mile Optimizer</p>

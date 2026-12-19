@@ -288,7 +288,7 @@ export const ComparisonPage: React.FC = () => {
         <div className="p-4 bg-slate-900/90 border border-slate-800 rounded-xl text-xs text-slate-300 space-y-2">
           <div className="flex items-center gap-2 text-white font-bold">
             <Sparkles className="w-4 h-4 text-blue-400" />
-            <span>Academic Synthesis for Faculty Evaluation</span>
+            <span>Algorithmic Tradeoff Synthesis</span>
           </div>
           <p className="text-slate-300 leading-relaxed text-[11px]">
             {data.analysis}

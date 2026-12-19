@@ -59,13 +59,13 @@ export const VivaDefenseModal: React.FC<VivaDefenseModalProps> = ({
             </div>
             <div>
               <h2 className="text-base font-bold text-white flex items-center gap-2">
-                DAA Viva Defense Master Toolkit
+                Algorithmic Analysis & Stress-Test Toolkit
                 <span className="px-2 py-0.5 rounded text-[10px] font-bold bg-blue-500/20 text-blue-400 border border-blue-500/30">
-                  Faculty Defense Mode
+                  Algorithm Lab
                 </span>
               </h2>
               <p className="text-xs text-slate-400">
-                Interactive recurrence calculator, formal asymptotic proofs, and 1-click examiner stress-tests
+                Interactive recurrence calculator, formal asymptotic proofs, and 1-click scenario stress-tests
               </p>
             </div>
           </div>
@@ -112,7 +112,7 @@ export const VivaDefenseModal: React.FC<VivaDefenseModalProps> = ({
             }`}
           >
             <Scale className="w-3.5 h-3.5" />
-            <span>Faculty Stress-Tests</span>
+            <span>Scenario Stress-Tests</span>
           </button>
 
           <button
@@ -124,7 +124,7 @@ export const VivaDefenseModal: React.FC<VivaDefenseModalProps> = ({
             }`}
           >
             <HelpCircle className="w-3.5 h-3.5" />
-            <span>Examiner Q&A Defense Dossier</span>
+            <span>Architecture & Design Q&A</span>
           </button>
         </div>
 
@@ -284,7 +284,7 @@ export const VivaDefenseModal: React.FC<VivaDefenseModalProps> = ({
           {activeTab === 'stress_tests' && (
             <div className="space-y-4">
               <p className="text-xs text-slate-300">
-                During your defense, examiners will ask: <em>"What happens if parameters change?"</em> Click any button below to instantly reconfigure the vehicle and recalculate the live dispatch plan:
+                Test how the optimization pipeline adapts under changing constraints:
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
@@ -361,7 +361,7 @@ export const VivaDefenseModal: React.FC<VivaDefenseModalProps> = ({
                       4. Restore Standard Baseline (20 kg, 1.0x Traffic)
                     </h4>
                     <p className="text-[11px] text-slate-400 mb-3">
-                      Restores default classroom PBL demonstration values (20 kg capacity, 1.0x baseline speed).
+                      Restores default baseline demonstration parameters (20 kg capacity, 1.0x baseline speed).
                     </p>
                   </div>
                   <button
@@ -423,7 +423,7 @@ export const VivaDefenseModal: React.FC<VivaDefenseModalProps> = ({
 
         {/* Modal Footer */}
         <div className="p-4 bg-slate-950/80 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
-          <span>RouteX DAA Project Defense Edition</span>
+          <span>RouteX Optimization Engine</span>
           <div className="flex gap-2">
             <button
               onClick={() => {
