@@ -84,7 +84,7 @@ flowchart TD
 
 ### Windows One-Click Launcher
 ```powershell
-git clone https://github.com/2007-RPS/RouteX.git
+git clone https://github.com/rudrasingh-io/RouteX.git
 cd RouteX
 .\run.bat
 ```
@@ -136,4 +136,4 @@ Covers **19 Pytest cases** across `test_api.py`, `test_dijkstra.py`, `test_greed
 ## License & Attribution
 
 Released under the [MIT License](LICENSE).  
-Upstream origin: [`yasheswar/RouteX`](https://github.com/yasheswar/RouteX) · Cleaned and maintained for portfolio showcase by [Rudra Pratap Singh (`2007-RPS`)](https://github.com/2007-RPS).
+Upstream origin: [`yasheswar/RouteX`](https://github.com/yasheswar/RouteX) · Cleaned and maintained for portfolio showcase by [Rudra Pratap Singh (`rudrasingh-io`)](https://github.com/rudrasingh-io).
